@@ -83,17 +83,33 @@ Everything profiled for Associated Press is published on APIs.io rather than in 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/associated-press/](https://apis.io/graphqls/associated-press/associated-press-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Associated Press Agentic Access](https://apis.io/agentic-access/associated-press/associated-press-agentic-access/)
+
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [accountdownloadsresponse](https://apis.io/schemas/associated-press/associated-press-accountdownloadsresponse/)
+- [accountfollowedtopicsresponse](https://apis.io/schemas/associated-press/associated-press-accountfollowedtopicsresponse/)
+- [accountplansresponse](https://apis.io/schemas/associated-press/associated-press-accountplansresponse/)
+- [accountquotasresponse](https://apis.io/schemas/associated-press/associated-press-accountquotasresponse/)
+- [accountresponse](https://apis.io/schemas/associated-press/associated-press-accountresponse/)
+- [contentresponse](https://apis.io/schemas/associated-press/associated-press-contentresponse/)
+- [feedresponse](https://apis.io/schemas/associated-press/associated-press-feedresponse/)
+- [monitor](https://apis.io/schemas/associated-press/associated-press-monitor/)
+- [monitorsResponse](https://apis.io/schemas/associated-press/associated-press-monitors-response/)
+- [rssresponse](https://apis.io/schemas/associated-press/associated-press-rssresponse/)
+- [searchresponse](https://apis.io/schemas/associated-press/associated-press-searchresponse/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Associated Press Context](https://apis.io/jsonld/associated-press/associated-press-context/)
 
 #### Collections (3)
 
@@ -103,12 +119,19 @@ Postman and Open Collection request collections.
 - [Associated Press AP Media Account Content API](https://apis.io/collections/associated-press/open-associated-press-content-api/)
 - [Associated Press AP Media Account Monitors and Alerts API](https://apis.io/collections/associated-press/open-associated-press-monitors-and-alerts-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Associated Press API Rules](https://apis.io/rules/associated-press/associated-press-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Associated Press Authentication](https://apis.io/security/associated-press/associated-press-authentication/)
 - [Associated Press Domain Security](https://apis.io/security/associated-press/associated-press-domain-security/)
+- [Associated Press Vulnerability Disclosure](https://apis.io/security/associated-press/associated-press-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -135,11 +158,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.ap.org/)
 - [Documentation](https://developer.ap.org/)
 - [Blog](https://www.ap.org/insights/)
+- [Terms of service](https://www.ap.org/terms-and-conditions/)
 - [GitHub](https://github.com/associatedpress)
 
 ## API Evangelist rating
 
-**Kin Score 29.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.3** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -150,7 +174,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 45.2 |
 | Access clarity | 7.9 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 25.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -173,6 +197,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
