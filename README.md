@@ -119,6 +119,12 @@ Postman and Open Collection request collections.
 - [Associated Press AP Media Account Content API](https://apis.io/collections/associated-press/open-associated-press-content-api/)
 - [Associated Press AP Media Account Monitors and Alerts API](https://apis.io/collections/associated-press/open-associated-press-monitors-and-alerts-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Associated Press Account Api Overlay](https://apis.io/overlays/associated-press/associated-press-account-api-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -163,18 +169,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.3** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 31.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 47.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 52.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 25.3** — agent-aware
+**Agent readiness 27.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,7 +191,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -199,8 +205,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/associated-press/](https://apis.io/providers/associated-press/).
 
